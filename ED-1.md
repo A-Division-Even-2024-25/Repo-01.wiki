@@ -1,5 +1,5 @@
 | QUESTIONS  | ANSWERS   | OBJECTIVES   | FUCTIONS | CONSTRAINTS |
-|------------|------------|------------|
+|------------|------------|------------|------------|-------------|
 | What is the space available in your office to hold the stamping bot?
 What is your budget?
 What specifications do you require?
