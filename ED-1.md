@@ -18,6 +18,21 @@ Do  you need remote access for the bot?
 Approximately how many papers will be stamped in a hour?
 What is the space available in your office to hold the stamping bot?
 What is your budget?  |
- | Row 1, C3  |
+ | YES
+YES
+
+
+YES
+YES
+
+
+
+
+
+
+
+YES
+
+YES  |
 |   | Row 2, C2  | Row 2, C3  |
 |   | Row 3, C2  | Row 3, C3  |
