@@ -1,0 +1,22 @@
+| QUESTIONS  | ANSWERS   | OBJECTIVES   |
+|------------|------------|------------|
+| What is the space available in your office to hold the stamping bot?
+What is your budget?
+What specifications do you require?
+What kind of stamps do you require?
+Do you have any time constraints?
+What shape and colour of the stamp do you need?
+Do you want an automatic feature?
+Do you want an option to modify the already existing stamp?
+Do you want a sensor to be installed?
+"Would you like the bot to count the number of stamps in a given time
+period?"
+"Would you like to recieve notifications if something goes wrong with 
+the bot?"
+Do you want a safety guide with the machine?
+Do  you need remote access for the bot?
+Approximately how many papers will be stamped in a hour?
+What is the space available in your office to hold the stamping bot?
+What is your budget?  | Row 1, C2  | Row 1, C3  |
+| Row 2, C1  | Row 2, C2  | Row 2, C3  |
+| Row 3, C1  | Row 3, C2  | Row 3, C3  |
