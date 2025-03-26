@@ -1,4 +1,4 @@
-| QUESTIONS  | ANSWERS   | OBJECTIVES   |
+| QUESTIONS  | ANSWERS   | OBJECTIVES   | FUCTIONS | CONSTRAINTS |
 |------------|------------|------------|
 | What is the space available in your office to hold the stamping bot?
 What is your budget?
@@ -17,6 +17,22 @@ Do you want a safety guide with the machine?
 Do  you need remote access for the bot?
 Approximately how many papers will be stamped in a hour?
 What is the space available in your office to hold the stamping bot?
-What is your budget?  | Row 1, C2  | Row 1, C3  |
-| Row 2, C1  | Row 2, C2  | Row 2, C3  |
-| Row 3, C1  | Row 3, C2  | Row 3, C3  |
+What is your budget?  | 4x4 feet
+5000 Rupees
+It would be preferable to know the speed at which the bot stamps.
+Company name stamps
+3 months
+Preferably round, Blue color
+Yes to reduce labour
+Yes 
+Yes, sensor which makes sure the paper is stamped only once
+Yes, so that the number of paper stamped are in count as well
+"Yes, that would be nice.Also try to involve a buzzer which rings once 
+all the papers are stamped"
+Yes.
+It would be helpfull if there was.
+10 (atleast)
+yes it must be accessible from a distance
+3 months  | Row 1, C3  |
+|   | Row 2, C2  | Row 2, C3  |
+|   | Row 3, C2  | Row 3, C3  |
