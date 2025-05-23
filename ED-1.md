@@ -17,8 +17,15 @@ Approximately how many papers will be stamped in a hour?| 10 (atleast) |        
 What is the space available in your office to hold the stamping bot?| Yes, it must be accessible from a distance |
 
 
+PROBLEM DEFINITION 
+    
+ Design an automatic stamping bot, which will be able to stamp on papers efficiently. The machine should be able to stamp the different company
+stamps which can reduce the labor and also it should be easily portable and user friendly. The machine must not exceed the volume of 2 cubic feet and 
+should stamp atleast 10 papers per hour and the budget to construct it must not exceed Rs.5000. The machine should alert the user once all papers have 
+been stamped and try to not stamp anywhere else other than on the paper.
 
 
+ 
 
 
 
