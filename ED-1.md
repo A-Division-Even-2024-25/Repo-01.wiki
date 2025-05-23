@@ -1,9 +1,9 @@
 | QUESTIONS  | ANSWERS   | OBJECTIVES   | FUCTIONS | CONSTRAINTS |
 |------------|------------|------------|------------|-------------|
-| What is the space available in your office to hold the stamping bot?
-What is your budget?
-What specifications do you require?
-What kind of stamps do you require?
+| What is the space available in your office to hold the stamping bot?|   2*2 feet    |             |            |  YES  |
+What is your budget? |5000 Rupees|            |             |  YES |
+What specifications do you require? | It would be preferable to know the speed at which the bot stamps |          | YES |          |
+What kind of stamps do you require?|Company name stamps |          |            | YES |
 Do you have any time constraints?
 What shape and colour of the stamp do you need?
 Do you want an automatic feature?
